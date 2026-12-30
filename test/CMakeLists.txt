@@ -1,3 +1,6 @@
 include(${CMAKE_SOURCE_DIR}/cmake/add_gtest_executable.cmake)
 
 add_gtest_executable(hello_UnitTest)
+add_gtest_executable(image_client_UnitTest)
+add_gtest_executable(panel_layout_UnitTest)
+add_gtest_executable(settings_UnitTest)
